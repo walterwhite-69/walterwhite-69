@@ -13,21 +13,11 @@
 - [![Profile](https://img.shields.io/badge/Profile-walterwhite--69-%2300aaff?style=for-the-badge&logo=github)](https://github.com/walterwhite-69)
 - ![Profile Views](https://komarev.com/ghpvc/?username=walterwhite-69&label=PROFILE+VIEWS&color=blueviolet&style=flat-square)
 
----
-
-## About Me
-![Typing Animation](https://readme-typing-svg.herokuapp.com/?font=Poppins&size=45&duration=2000&pause=1000&color=4CAF50&center=true&vCenter=true&width=1200&height=180&lines=Professional+bug+creator;Ctrl%2BC+%E2%86%92+Ctrl%2BV+engineer;99.1%25+pure+spaghetti+code;Currently+cooking+random+projects.)
-
-
-
-
----
 
 ## Skills & Stack
 - a guy with no skill
 
 
-
 ---
 
-> “Cooking code, Serving bugs” 
+> Cooking code, Serving bugs.
